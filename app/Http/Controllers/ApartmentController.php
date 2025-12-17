@@ -14,7 +14,7 @@ class ApartmentController extends Controller
     public function index()
     {
 
-        $Apartments = ApartmentResource::collection(Apartment::all());     
+        $Apartments = ApartmentResource::collection(Apartment::all());   
         return response()->json($Apartments);
     }
 }
